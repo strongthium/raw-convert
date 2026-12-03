@@ -13,7 +13,7 @@ it's put where you want it, and run from a command prompt or PowerShell.
 
 | | |
 |---|---|
-| **The .NET 10 Runtime** | the program runs on the [.NET 10 Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) installed on the PC, which Microsoft Update keeps patched. The runtime isn't inside the `.exe`, which is why it's small |
+| **The .NET 10 Runtime or a later one** | the program runs on the [.NET 10 Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) or a later one installed on the PC, which Microsoft Update keeps patched. The runtime isn't inside the `.exe`, which is why it's small |
 | **The Raw Image Extension** | Windows itself develops the RAW photos, with Microsoft's free [Raw Image Extension](https://apps.microsoft.com/detail/9NCTDW2W1BH8) from the Microsoft Store. Without it no photo converts, and `raw-convert` says where to get it (see [Messages and exit codes](messages.md)) |
 
 Nothing else: `raw-convert` reads the CR2's details and writes the PNG or TIFF itself, and leaves the RAW to Windows.

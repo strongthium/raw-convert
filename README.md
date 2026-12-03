@@ -76,7 +76,7 @@ every file written back with Windows' own decoders, which aren't `raw-convert`'s
 
 Download the zip from [Releases](../../releases/latest), or take the `.exe` straight from [`public/`](public), which
 always holds the latest build: `raw-convert.exe`, about 300 KB, for Windows 10 and 11 on x64 PCs. Put it in a folder
-on your `PATH`, or run it from where it is. It runs on the [.NET 10 Runtime](https://dotnet.microsoft.com/download/dotnet/10.0)
+on your `PATH`, or run it from where it is. It runs on the [.NET 10 Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) or a later one
 installed on the PC, which Microsoft Update keeps patched.
 
 The RAW photos are developed by Windows itself, with Microsoft's free

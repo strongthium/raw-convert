@@ -13,7 +13,7 @@ Every command of `raw-convert`, with what each option does, what it prints and h
 ```
 1. Download raw-convert-<version>-win-x64-needs-dotnet.zip from
    https://github.com/strongthium/raw-convert/releases/latest and take raw-convert.exe out of it.
-2. If they aren't installed, install the .NET 10 Runtime and Microsoft's free Raw Image Extension:
+2. If they aren't installed, install the .NET 10 Runtime or a later one and Microsoft's free Raw Image Extension:
    https://dotnet.microsoft.com/download/dotnet/10.0
    https://apps.microsoft.com/detail/9NCTDW2W1BH8
 3. In PowerShell, in the folder raw-convert.exe is in:
@@ -24,7 +24,7 @@ Every command of `raw-convert`, with what each option does, what it prints and h
 
 | | |
 |---|---|
-| [Installing](installing.md) | what it needs (the .NET 10 Runtime and the Raw Image Extension), where to get it and where to put it |
+| [Installing](installing.md) | what it needs (the .NET 10 Runtime or a later one and the Raw Image Extension), where to get it and where to put it |
 | [`--about` and `--update`](about-and-updates.md) | who makes it, whether there's a newer version, and installing it |
 
 ## Converting
